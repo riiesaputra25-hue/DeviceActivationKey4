@@ -3599,4 +3599,10 @@
         "expirydate": "12-2-2041",
         "Allowoffline": true
     },
+    {
+        "device_id": "6794f65dd94468ce",
+        "key": "6794f65dd94468ce",
+        "expirydate": "13-2-2041",
+        "Allowoffline": true
+    },
 ]
