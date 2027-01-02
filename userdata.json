@@ -3923,4 +3923,10 @@
         "expirydate": "7-4-2041",
         "Allowoffline": true
     },
+    {
+        "device_id": "c31346333d41448f",
+        "key": "c31346333d41448f",
+        "expirydate": "8-4-2041",
+        "Allowoffline": true
+    },
 ]
